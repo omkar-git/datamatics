@@ -105,14 +105,5 @@ The warehouse supports:
 
 ---
 
-## **How to Run**
 
-1. **Clone the repo & create virtual environment:**
 
-```bash
-git clone <repo-url>
-cd datamatics
-python3 -m venv venv
-source venv/bin/activate  # Mac/Linux
-venv\Scripts\activate     # Windows
-pip install -r requirements.txt
