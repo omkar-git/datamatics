@@ -1,0 +1,101 @@
+product_id,product_name,category,subcategory,unit_price
+PROD00001,MacBook LemonChiffon,Electronics,Laptops,180.45
+PROD00002,Ergonomic Chair GreenYellow,Furniture,Chairs,265.5
+PROD00003,Coffee Table Orchid,Furniture,Tables,1060.07
+PROD00004,Manila Envelope LawnGreen,Office Supplies,Envelopes,1858.54
+PROD00005,Clip Board MediumBlue,Office Supplies,Binders,803.99
+PROD00006,Highlighter LightSkyBlue,Office Supplies,Pens,1800.23
+PROD00007,Ergonomic Chair Olive,Furniture,Chairs,457.15
+PROD00008,Ergonomic Chair SeaGreen,Furniture,Chairs,1181.0
+PROD00009,iPhone White,Electronics,Smartphones,465.59
+PROD00010,iPad MintCream,Electronics,Tablets,1033.17
+PROD00011,Bookshelf Linen,Furniture,Storage,1083.08
+PROD00012,Manila Envelope LightGoldenRodYellow,Office Supplies,Envelopes,1571.39
+PROD00013,Conference Table MistyRose,Furniture,Tables,202.89
+PROD00014,Corner Desk Thistle,Furniture,Desks,828.09
+PROD00015,Copy Paper SpringGreen,Office Supplies,Paper,130.62
+PROD00016,Ballpoint Pen SeaGreen,Office Supplies,Pens,504.83
+PROD00017,Keyboard DarkGreen,Electronics,Accessories,849.54
+PROD00018,Bookshelf SeaShell,Furniture,Storage,1750.23
+PROD00019,Mouse MediumAquaMarine,Electronics,Accessories,110.67
+PROD00020,Copy Paper GreenYellow,Office Supplies,Paper,1853.47
+PROD00021,HP Spectre NavajoWhite,Electronics,Laptops,976.43
+PROD00022,Mouse Maroon,Electronics,Accessories,337.63
+PROD00023,Headphones PaleVioletRed,Electronics,Accessories,1853.77
+PROD00024,Corner Desk Brown,Furniture,Desks,1396.22
+PROD00025,Manila Envelope Indigo,Office Supplies,Envelopes,387.9
+PROD00026,iPhone DarkViolet,Electronics,Smartphones,1498.47
+PROD00027,OnePlus Azure,Electronics,Smartphones,1010.67
+PROD00028,3-Ring Binder LightGoldenRodYellow,Office Supplies,Binders,1921.95
+PROD00029,MacBook PapayaWhip,Electronics,Laptops,1194.12
+PROD00030,Folder LightYellow,Office Supplies,Binders,248.57
+PROD00031,3-Ring Binder DeepSkyBlue,Office Supplies,Binders,1242.57
+PROD00032,Writing Desk Gray,Furniture,Desks,416.48
+PROD00033,Gel Pen MediumPurple,Office Supplies,Pens,538.57
+PROD00034,Kindle Khaki,Electronics,Tablets,639.19
+PROD00035,OnePlus Olive,Electronics,Smartphones,1246.11
+PROD00036,Copy Paper LemonChiffon,Office Supplies,Paper,1079.89
+PROD00037,Gel Pen SpringGreen,Office Supplies,Pens,1867.19
+PROD00038,Dell XPS MediumSlateBlue,Electronics,Laptops,577.12
+PROD00039,L-Shaped Desk LightCyan,Furniture,Desks,1339.05
+PROD00040,Ballpoint Pen SlateGray,Office Supplies,Pens,1878.47
+PROD00041,iPad SlateGray,Electronics,Tablets,1780.53
+PROD00042,Clip Board Salmon,Office Supplies,Binders,570.69
+PROD00043,Galaxy Tab FloralWhite,Electronics,Tablets,1378.12
+PROD00044,Storage Bin MidnightBlue,Furniture,Storage,1811.62
+PROD00045,OnePlus FloralWhite,Electronics,Smartphones,1660.4
+PROD00046,Pixel DarkSlateGray,Electronics,Smartphones,1544.53
+PROD00047,Gel Pen YellowGreen,Office Supplies,Pens,1485.05
+PROD00048,Letter Envelope SlateGray,Office Supplies,Envelopes,232.63
+PROD00049,3-Ring Binder GhostWhite,Office Supplies,Binders,1670.84
+PROD00050,Folder Yellow,Office Supplies,Binders,263.62
+PROD00051,L-Shaped Desk Chocolate,Furniture,Desks,1798.86
+PROD00052,MacBook Violet,Electronics,Laptops,713.82
+PROD00053,Manila Envelope BlanchedAlmond,Office Supplies,Envelopes,1852.27
+PROD00054,ThinkPad Crimson,Electronics,Laptops,1764.02
+PROD00055,Dell XPS BurlyWood,Electronics,Laptops,1566.95
+PROD00056,Coffee Table AntiqueWhite,Furniture,Tables,326.8
+PROD00057,Sticky Notes PaleVioletRed,Office Supplies,Paper,1745.61
+PROD00058,Standing Desk DarkSlateGray,Furniture,Tables,1635.01
+PROD00059,Writing Desk Lavender,Furniture,Desks,1642.87
+PROD00060,MacBook CornflowerBlue,Electronics,Laptops,1323.47
+PROD00061,Writing Desk DeepPink,Furniture,Desks,1730.06
+PROD00062,Corner Desk Aqua,Furniture,Desks,1362.24
+PROD00063,Ballpoint Pen IndianRed,Office Supplies,Pens,239.53
+PROD00064,Coffee Table Tan,Furniture,Tables,86.13
+PROD00065,Bubble Mailer SaddleBrown,Office Supplies,Envelopes,1459.8
+PROD00066,Filing Cabinet Navy,Furniture,Storage,776.54
+PROD00067,Clip Board Chocolate,Office Supplies,Binders,98.33
+PROD00068,Ergonomic Chair SkyBlue,Furniture,Chairs,734.8
+PROD00069,Surface SlateBlue,Electronics,Tablets,1330.14
+PROD00070,Surface Azure,Electronics,Tablets,1337.12
+PROD00071,Storage Bin AntiqueWhite,Furniture,Storage,1113.28
+PROD00072,Charger White,Electronics,Accessories,1357.86
+PROD00073,Kindle PaleVioletRed,Electronics,Tablets,1100.4
+PROD00074,Surface Aquamarine,Electronics,Tablets,428.26
+PROD00075,Highlighter Azure,Office Supplies,Pens,889.15
+PROD00076,Folder Wheat,Office Supplies,Binders,1589.53
+PROD00077,3-Ring Binder LightSalmon,Office Supplies,Binders,574.73
+PROD00078,Ballpoint Pen WhiteSmoke,Office Supplies,Pens,1638.66
+PROD00079,Galaxy Tab LightSlateGray,Electronics,Tablets,1615.06
+PROD00080,iPhone Azure,Electronics,Smartphones,497.24
+PROD00081,Executive Chair SteelBlue,Furniture,Chairs,834.74
+PROD00082,Folder Plum,Office Supplies,Binders,993.81
+PROD00083,MacBook Fuchsia,Electronics,Laptops,1786.39
+PROD00084,Keyboard DarkMagenta,Electronics,Accessories,360.01
+PROD00085,Letter Envelope DarkGray,Office Supplies,Envelopes,1119.24
+PROD00086,Keyboard Violet,Electronics,Accessories,1604.82
+PROD00087,Highlighter DeepPink,Office Supplies,Pens,1229.18
+PROD00088,Box LawnGreen,Office Supplies,Envelopes,1795.44
+PROD00089,Box GoldenRod,Office Supplies,Envelopes,525.79
+PROD00090,Kindle Violet,Electronics,Tablets,1257.23
+PROD00091,Filing Cabinet LightCoral,Furniture,Storage,1429.95
+PROD00092,Surface MidnightBlue,Electronics,Tablets,646.22
+PROD00093,Cardstock LightGreen,Office Supplies,Paper,310.15
+PROD00094,Standing Desk Orchid,Furniture,Tables,137.82
+PROD00095,Corner Desk Cyan,Furniture,Desks,837.39
+PROD00096,Charger Navy,Electronics,Accessories,1810.63
+PROD00097,Sticky Notes PaleGreen,Office Supplies,Paper,959.19
+PROD00098,Corner Desk Salmon,Furniture,Desks,1708.36
+PROD00099,Side Table LemonChiffon,Furniture,Tables,446.65
+PROD00100,Filing Cabinet Ivory,Furniture,Storage,783.83

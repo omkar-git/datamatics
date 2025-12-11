@@ -1,0 +1,201 @@
+customer_id,customer_name,email,country,city,segment
+CUST00001,Allison Hill,donaldgarcia@example.net,Uganda,New Roberttown,Home Office
+CUST00002,David Guzman,jennifermiles@example.com,Cyprus,Lawrencetown,Consumer
+CUST00003,Caitlin Henderson,eric51@example.org,Hong Kong,West Melanieview,Consumer
+CUST00004,Monica Herrera,smiller@example.net,Niger,Barbaraland,Home Office
+CUST00005,Darren Roberts,wyattmichelle@example.com,Fiji,Reidstad,Corporate
+CUST00006,Henry Santiago,lynchgeorge@example.net,Ecuador,South Noah,Consumer
+CUST00007,Margaret Hawkins DDS,perezantonio@example.com,Iran,Carlshire,Consumer
+CUST00008,Emily Rios,pwilkerson@example.com,Cambodia,Donaldside,Consumer
+CUST00009,Nicole Patterson,icox@example.net,Lithuania,Port Brandonville,Home Office
+CUST00010,Christopher Becker,cruzcaitlin@example.com,Marshall Islands,Tashatown,Consumer
+CUST00011,Ashley Dyer,kayla51@example.com,Jordan,South Aaron,Home Office
+CUST00012,Michelle Stanton,williamrodriguez@example.net,French Southern Territories,East Nathaniel,Home Office
+CUST00013,Troy Nielsen,georgetracy@example.org,Vanuatu,Natashaport,Home Office
+CUST00014,David Bradley,millertodd@example.org,Senegal,East Donna,Consumer
+CUST00015,Carmen Rose,ibrandt@example.net,Portugal,Lake Larry,Home Office
+CUST00016,Marie Kim DDS,wrightcaleb@example.org,Namibia,New Jeffrey,Corporate
+CUST00017,Mark Perez,heathchad@example.org,Fiji,Lewisberg,Consumer
+CUST00018,Sonya Johnston,kristenaguirre@example.org,Bhutan,Lake Ryanchester,Consumer
+CUST00019,Scott Brown,brownjessica@example.org,Egypt,East Amanda,Consumer
+CUST00020,Clifford Ford,ramosmichelle@example.net,Bolivia,Lake Yvettetown,Consumer
+CUST00021,Tammy Allison,richardolson@example.com,United Kingdom,East Nicholasfurt,Consumer
+CUST00022,Richard Gibson,uhorton@example.net,Panama,Mooreport,Home Office
+CUST00023,Anthony Fitzgerald,adkinsbrian@example.net,Lesotho,North Susan,Home Office
+CUST00024,Cody Larson,richarddavid@example.net,Egypt,New Christophershire,Consumer
+CUST00025,Emily Green,john62@example.net,Oman,Stephenland,Home Office
+CUST00026,Marc Hart,jonesjason@example.com,Bulgaria,Nicolebury,Consumer
+CUST00027,Christopher Bass,cheryl80@example.net,Svalbard & Jan Mayen Islands,Sarahville,Home Office
+CUST00028,Brandy Wilson,newtoneric@example.com,Netherlands,Lake Matthew,Home Office
+CUST00029,Sarah Wagner,rebecca01@example.net,Jamaica,Bradleymouth,Home Office
+CUST00030,Mandy Green,barnold@example.net,Algeria,North Sierraberg,Home Office
+CUST00031,Sandra Aguilar,russellwilliams@example.com,United Arab Emirates,West Jasonbury,Corporate
+CUST00032,Heather Castro,vdickson@example.org,Uzbekistan,Port Francisco,Consumer
+CUST00033,Cassandra Gutierrez,jillcook@example.com,Spain,West Erik,Corporate
+CUST00034,Janet Williams,dwalker@example.com,Gambia,East Andrew,Home Office
+CUST00035,Garrett Lin,michael86@example.net,Tajikistan,Sheilaville,Corporate
+CUST00036,Debbie Carpenter,benjamin96@example.com,Saint Lucia,Samuelhaven,Consumer
+CUST00037,Steven Lee,fletcheraaron@example.net,Poland,West Ryan,Consumer
+CUST00038,Tammie Hanson,cortezkevin@example.com,Papua New Guinea,Nguyenport,Home Office
+CUST00039,Cheryl Ortega,lbyrd@example.net,Montenegro,Richardtown,Corporate
+CUST00040,Daniel Floyd,steven73@example.net,Lebanon,Lake Christopher,Corporate
+CUST00041,Mackenzie Rogers,emilywalker@example.org,Cameroon,North Johnfort,Corporate
+CUST00042,Patricia Gibson,jennifercruz@example.com,Ecuador,Lake Grace,Consumer
+CUST00043,Shannon Mcclure,zrobinson@example.net,Maldives,Williamsbury,Consumer
+CUST00044,Barbara Anderson,jcontreras@example.net,Ghana,Salazarhaven,Corporate
+CUST00045,Terry Griffin,juliawells@example.com,Sao Tome and Principe,Port Dana,Consumer
+CUST00046,Kelly Sims,scott43@example.com,Grenada,Patricialand,Consumer
+CUST00047,David Benson,calebrussell@example.net,Lao People's Democratic Republic,Brownchester,Corporate
+CUST00048,Randy Shah,gateskathy@example.com,Lesotho,West Kennethfurt,Consumer
+CUST00049,Tiffany Barnes,tracynelson@example.com,Antarctica (the territory South of 60 deg S),Rogersfurt,Corporate
+CUST00050,Sara Calhoun,meadowsbrittany@example.net,Anguilla,Lake Roymouth,Corporate
+CUST00051,David Murphy,wmurphy@example.com,Fiji,Kingland,Home Office
+CUST00052,Paul Williams,jeffrey10@example.org,Zambia,East Mary,Corporate
+CUST00053,Cynthia Wells,elliottjeffery@example.net,Equatorial Guinea,Garyville,Consumer
+CUST00054,Carla Collins,hickmanbarbara@example.com,Indonesia,North Brittany,Home Office
+CUST00055,Dana Terry,melissa91@example.net,Slovenia,West Amandastad,Corporate
+CUST00056,Matthew Smith,gshort@example.com,Guyana,Zimmermanchester,Home Office
+CUST00057,Joseph Santos,umarshall@example.net,Ethiopia,Melissaland,Consumer
+CUST00058,Jerry Christensen,frogers@example.com,Cocos (Keeling) Islands,Lewisview,Corporate
+CUST00059,Spencer Haynes,angela83@example.org,Dominican Republic,Freemanbury,Consumer
+CUST00060,Maria Henry,davisjeffrey@example.net,Ecuador,Elizabethstad,Home Office
+CUST00061,Joseph Coleman,michael74@example.com,El Salvador,North Jennifer,Corporate
+CUST00062,Patrick Tapia,jamesrodgers@example.com,Saint Kitts and Nevis,Tinaborough,Home Office
+CUST00063,Isaac Turner,joshuamccann@example.net,French Guiana,Lake Miranda,Home Office
+CUST00064,Shane Andrews MD,dpeterson@example.com,Wallis and Futuna,Wilsonland,Corporate
+CUST00065,Benjamin Soto,hernandezlisa@example.com,Belize,North Angela,Home Office
+CUST00066,Kyle Montgomery,chayes@example.com,Tokelau,Torreston,Consumer
+CUST00067,Natalie Meza,colleenbaker@example.org,Cayman Islands,East Andrea,Home Office
+CUST00068,Jason Norris,ocarter@example.com,Romania,Jacquelinemouth,Consumer
+CUST00069,David Baker,ronaldstephens@example.net,Canada,Margaretland,Consumer
+CUST00070,Ricky Larson,scott74@example.net,Iraq,Vincentfort,Home Office
+CUST00071,Kyle Preston,cassandra01@example.org,Peru,Port Emilyview,Consumer
+CUST00072,Pamela Thompson,lmoon@example.net,Jordan,Costafort,Corporate
+CUST00073,Gary Santiago,marksteele@example.com,Panama,Cervantesside,Consumer
+CUST00074,Brandon King,cordovarichard@example.net,Sweden,Lake Mollymouth,Consumer
+CUST00075,Cody Cox,wgarrett@example.org,Costa Rica,Andreaport,Consumer
+CUST00076,Michael Martinez,jennifercollins@example.org,Micronesia,Davisville,Corporate
+CUST00077,Bruce Collier,scantu@example.net,Romania,Robertfort,Corporate
+CUST00078,Mrs. Kristen Reyes,michellehill@example.com,Guam,Loriport,Corporate
+CUST00079,Sara Carpenter,cgrimes@example.net,Liberia,Martinside,Home Office
+CUST00080,Timothy Kane,ashleyhall@example.com,Aruba,Juliefurt,Corporate
+CUST00081,Matthew Hoover,tylerjohnson@example.net,Nauru,Mollymouth,Consumer
+CUST00082,Thomas Smith,robertpena@example.org,Belarus,Harringtonview,Corporate
+CUST00083,Michael Santos,melissa86@example.com,Niue,Brennanton,Corporate
+CUST00084,Cynthia Cohen,wendy16@example.org,Senegal,South Garrettport,Consumer
+CUST00085,Amber Flynn,michael62@example.org,Marshall Islands,Knightburgh,Home Office
+CUST00086,Bob Pitts,tyleraguilar@example.org,Kyrgyz Republic,Stevetown,Corporate
+CUST00087,Julie Roberts,charleslandry@example.net,French Southern Territories,Vaughnmouth,Home Office
+CUST00088,Christina Cruz,yrodriguez@example.net,Guinea-Bissau,Victoriaport,Home Office
+CUST00089,Ronald Foster,knightgina@example.net,Australia,Wallport,Home Office
+CUST00090,Crystal Pham,danaoliver@example.net,Saudi Arabia,Lake Colton,Consumer
+CUST00091,Amanda Kramer,rileyjessica@example.org,United States of America,Markchester,Home Office
+CUST00092,Carlos Ryan,alyssa42@example.com,United States Minor Outlying Islands,Coffeyport,Home Office
+CUST00093,Gina Wilson,taylortammy@example.net,Saint Kitts and Nevis,Coffeyside,Consumer
+CUST00094,Richard Smith,gibsonemily@example.net,Estonia,Carsonstad,Home Office
+CUST00095,David Johnson,rose31@example.net,Swaziland,Blankenshipport,Home Office
+CUST00096,Audrey Williams,torrestravis@example.org,Dominica,South Shawn,Consumer
+CUST00097,Natalie Bautista,umatthews@example.org,Turks and Caicos Islands,Penafort,Consumer
+CUST00098,Teresa Ramirez,jeff73@example.com,Bolivia,Amystad,Corporate
+CUST00099,Donald Donaldson,ndavis@example.net,Northern Mariana Islands,North Kristinbury,Corporate
+CUST00100,Rachel Harris DVM,brendali@example.org,Greenland,Port Rachel,Corporate
+CUST00101,Scott Thomas,amberlindsey@example.org,Panama,East Alexisbury,Home Office
+CUST00102,Alexis Baker,judyfox@example.net,Bahrain,Weststad,Home Office
+CUST00103,Ashley Gordon,acostaregina@example.net,Mali,Stephentown,Home Office
+CUST00104,John Morales,henryrenee@example.org,United Arab Emirates,West Charleneland,Consumer
+CUST00105,Marcus Richards,oscar98@example.com,Korea,Garciaville,Home Office
+CUST00106,Marilyn Mack,russellbeasley@example.com,Guadeloupe,Rossville,Corporate
+CUST00107,Erik Scott,gloriawells@example.org,Switzerland,North Ryanstad,Consumer
+CUST00108,Kristie Willis,elizabeth65@example.net,Wallis and Futuna,Parrishton,Consumer
+CUST00109,Lindsay Bell,ericolson@example.org,Guernsey,Dannyview,Consumer
+CUST00110,Renee Bruce,lynchdiane@example.net,Ethiopia,East Joshuaport,Corporate
+CUST00111,Heather White,ashleymorales@example.org,Saint Vincent and the Grenadines,North Julieborough,Corporate
+CUST00112,Jesse Moore,jennifer99@example.org,Turks and Caicos Islands,East Ericton,Corporate
+CUST00113,Denise Stanley,alawson@example.com,Cuba,West Russellport,Consumer
+CUST00114,Leslie Rose,brandon69@example.org,Albania,West Sierra,Consumer
+CUST00115,Pamela Roberts,smithjulie@example.org,Bulgaria,Patelbury,Home Office
+CUST00116,Sandra Drake,sandersjudy@example.com,Andorra,Morsemouth,Home Office
+CUST00117,Laura Mckinney,zroberts@example.org,Greece,Port Stacey,Corporate
+CUST00118,Michael Cox,prichard@example.com,Namibia,Warrenfurt,Consumer
+CUST00119,Nichole Walker,charlesschultz@example.net,Malawi,Port Michael,Home Office
+CUST00120,Sabrina Briggs,curtisscott@example.org,Netherlands,Port Katherine,Corporate
+CUST00121,Trevor Burton,wwebster@example.net,Kiribati,Michellemouth,Corporate
+CUST00122,Barry Ramos,laura90@example.com,Madagascar,West Steventon,Home Office
+CUST00123,Ronald Jones,gilbertwilliam@example.com,Mozambique,South Reginashire,Corporate
+CUST00124,Erica Alvarez,susanhayes@example.com,Rwanda,New Debbieton,Consumer
+CUST00125,Jeffrey Gonzales,michaelhardin@example.com,Ireland,Erikaton,Corporate
+CUST00126,Maria Jones,grantpaul@example.com,Saint Kitts and Nevis,West Christopher,Consumer
+CUST00127,Sydney Collins,tanderson@example.org,Georgia,Schneidermouth,Consumer
+CUST00128,Meagan Calderon,lucasrodney@example.com,Andorra,Kyleborough,Home Office
+CUST00129,Ralph Lee,ericphillips@example.org,Madagascar,Lake Matthewberg,Home Office
+CUST00130,Brittany White,jenniferwilliams@example.com,Philippines,South Cheryl,Home Office
+CUST00131,Rachel Young,kylestokes@example.com,United Kingdom,West Erika,Corporate
+CUST00132,Jessica Hammond,ashaw@example.org,Svalbard & Jan Mayen Islands,Port Cassandra,Home Office
+CUST00133,Amy Castillo,angela18@example.org,Finland,Port Ethanmouth,Home Office
+CUST00134,Brittany Kim,lisawilkerson@example.org,Israel,South Waynebury,Corporate
+CUST00135,Brad Walker,sarah52@example.org,Argentina,Samanthafort,Home Office
+CUST00136,Brenda Thornton,fgilbert@example.org,Equatorial Guinea,Port Edward,Corporate
+CUST00137,Lisa Henderson,john10@example.org,Italy,Brownfort,Corporate
+CUST00138,Alexis Robertson,jennifercarter@example.org,Nicaragua,Johnchester,Consumer
+CUST00139,Michael Mills,carlos88@example.net,Solomon Islands,South Morganton,Consumer
+CUST00140,Veronica King,kellycarlos@example.org,Saint Martin,Port Bonniemouth,Home Office
+CUST00141,Harold Morgan,mariacohen@example.net,Lesotho,Port Dennis,Corporate
+CUST00142,Terri Johnson,bradleygonzalez@example.org,Germany,Zacharyside,Consumer
+CUST00143,Andrew Lucas,michael05@example.com,British Virgin Islands,Samuelfurt,Consumer
+CUST00144,Stephanie Hughes,tylerjimenez@example.net,Ethiopia,Lake Rogerchester,Consumer
+CUST00145,Samantha Gardner,curtis54@example.com,Kiribati,Jacksonmouth,Consumer
+CUST00146,Andrew Berg,christina64@example.net,Somalia,North Emilyfurt,Home Office
+CUST00147,Robert Shelton,thomascathy@example.com,Antigua and Barbuda,North Joel,Consumer
+CUST00148,Heidi Herring,jacobserika@example.com,Holy See (Vatican City State),Hinesshire,Home Office
+CUST00149,Jacob Edwards,john10@example.net,Colombia,Holmesside,Corporate
+CUST00150,Reginald Padilla,wendymitchell@example.com,Cook Islands,East Melissamouth,Home Office
+CUST00151,Micheal Osborn,elizabeth18@example.net,French Guiana,Melissaburgh,Consumer
+CUST00152,Katie Martinez,laurayoung@example.com,Anguilla,Angelastad,Corporate
+CUST00153,William Anderson,jonesraymond@example.net,Saint Helena,Foxchester,Corporate
+CUST00154,Angela Compton,coleerin@example.com,Brunei Darussalam,Port Tammy,Home Office
+CUST00155,Thomas Brown,holmeskevin@example.org,Gibraltar,West Stacey,Corporate
+CUST00156,Diane Miller,cynthiapierce@example.org,Niue,Christinaland,Home Office
+CUST00157,Caroline David,georgeweber@example.net,Guadeloupe,Port Michelleland,Corporate
+CUST00158,Martin Ray,katiebutler@example.net,Antarctica (the territory South of 60 deg S),Smallside,Home Office
+CUST00159,Tyler Webb,eevans@example.net,Bahamas,South Robert,Consumer
+CUST00160,Gerald Thomas,jessica56@example.org,Senegal,Zacharyville,Home Office
+CUST00161,John Adams,donaldwilliams@example.com,Tonga,Wrightburgh,Home Office
+CUST00162,Taylor Griffith,kathrynjimenez@example.net,Lao People's Democratic Republic,Kochfort,Consumer
+CUST00163,Tony Wagner,jasongomez@example.org,Finland,Harperfort,Home Office
+CUST00164,Adam Rodriguez,nicoleluna@example.com,Haiti,South Brettside,Home Office
+CUST00165,Juan Jones,rduran@example.net,Pitcairn Islands,East Theresafurt,Corporate
+CUST00166,William Grant,kari39@example.net,Iran,North Benjaminmouth,Home Office
+CUST00167,Kelly Hernandez,markaustin@example.org,India,Brittneyhaven,Corporate
+CUST00168,Kim Erickson,thomas05@example.com,Peru,South Brandytown,Consumer
+CUST00169,Deborah Rios,jennifersilva@example.org,Malta,Hernandezbury,Corporate
+CUST00170,Travis Rodriguez,alexanderrobert@example.com,Portugal,South Warren,Corporate
+CUST00171,Kaitlyn Charles,thorntonapril@example.net,Greece,Foxmouth,Consumer
+CUST00172,Julia Patel,erica49@example.com,Congo,West Angela,Corporate
+CUST00173,William Evans,janet75@example.com,Guernsey,Keithshire,Consumer
+CUST00174,Jamie Baird,stephanie24@example.org,France,West Sandraview,Home Office
+CUST00175,Cindy Clayton,sarah42@example.org,Nicaragua,East Brent,Home Office
+CUST00176,Courtney Hall,gutierrezjennifer@example.org,Pitcairn Islands,North Tamara,Corporate
+CUST00177,Brooke Delgado,mwoods@example.com,Gibraltar,Debbieland,Home Office
+CUST00178,Crystal Rodgers,gentrygregory@example.org,Vietnam,Port Randyfort,Consumer
+CUST00179,Paul Brennan,nancy04@example.net,Netherlands,West Justinside,Home Office
+CUST00180,Stacy Anderson,znelson@example.org,Greenland,Lake Stephen,Consumer
+CUST00181,Cody Doyle,ashley32@example.net,Togo,Wilcoxhaven,Home Office
+CUST00182,James Davis,thomasboyle@example.org,Eritrea,Youngview,Corporate
+CUST00183,Elizabeth Sharp,greenmichael@example.org,Bahamas,South Kurtfurt,Home Office
+CUST00184,Tammy Barron,hannah45@example.net,Cyprus,East Timothy,Home Office
+CUST00185,William Brooks,ztodd@example.net,Sweden,Port John,Home Office
+CUST00186,Shelley Miller,xrice@example.org,United States Virgin Islands,North Mariahaven,Consumer
+CUST00187,Joshua Martin,nwilson@example.net,Myanmar,Davishaven,Consumer
+CUST00188,Anthony Anderson,dbryant@example.net,Kyrgyz Republic,Jenniferfurt,Corporate
+CUST00189,Aaron Robinson,williamsmelvin@example.org,Mauritius,North Valeriefort,Consumer
+CUST00190,Jason Mack,ybrooks@example.com,Trinidad and Tobago,Bennettside,Home Office
+CUST00191,Scott Wilson,urice@example.org,Syrian Arab Republic,Port Andrewport,Home Office
+CUST00192,Nathan Coleman,pmorrow@example.com,Guatemala,West Jacob,Consumer
+CUST00193,Pamela Johnson,bmendez@example.org,Costa Rica,North Brittneymouth,Home Office
+CUST00194,Michele Williams,moralesjimmy@example.org,Saudi Arabia,East Williamport,Corporate
+CUST00195,Thomas Johnston,joel28@example.org,Isle of Man,Joshuaside,Corporate
+CUST00196,Sheryl Buck,dpeters@example.com,Western Sahara,Floydmouth,Consumer
+CUST00197,Jennifer Evans,karenwells@example.org,French Southern Territories,Port Steven,Consumer
+CUST00198,Jason Butler,paulscott@example.com,Oman,South Melanieland,Corporate
+CUST00199,Sandra Williams,mnunez@example.org,Tunisia,East Lindashire,Corporate
+CUST00200,Kristin Mendoza,kevin03@example.org,Saint Vincent and the Grenadines,Lake Yvonnefort,Consumer

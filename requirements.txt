@@ -1,0 +1,5 @@
+duckdb==1.4.3
+pandas>=1.5
+faker>=18.0.0
+matplotlib>=3.5
+pyarrow>=11.0.0

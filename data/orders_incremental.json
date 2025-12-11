@@ -1,0 +1,502 @@
+[
+  {
+    "order_id": "ORD002001",
+    "customer_id": "CUST00147",
+    "product_id": "PROD00017",
+    "order_date": "2025-12-11",
+    "quantity": 5,
+    "unit_price": 849.54,
+    "discount": 0,
+    "total_amount": 4247.7
+  },
+  {
+    "order_id": "ORD002002",
+    "customer_id": "CUST00095",
+    "product_id": "PROD00092",
+    "order_date": "2025-12-11",
+    "quantity": 5,
+    "unit_price": 646.22,
+    "discount": 0.1,
+    "total_amount": 2907.99
+  },
+  {
+    "order_id": "ORD002003",
+    "customer_id": "CUST00037",
+    "product_id": "PROD00049",
+    "order_date": "2025-12-11",
+    "quantity": 3,
+    "unit_price": 1670.84,
+    "discount": 0,
+    "total_amount": 5012.52
+  },
+  {
+    "order_id": "ORD002004",
+    "customer_id": "CUST00076",
+    "product_id": "PROD00056",
+    "order_date": "2025-12-11",
+    "quantity": 5,
+    "unit_price": 326.8,
+    "discount": 0.05,
+    "total_amount": 1552.3
+  },
+  {
+    "order_id": "ORD002005",
+    "customer_id": "CUST00068",
+    "product_id": "PROD00009",
+    "order_date": "2025-12-11",
+    "quantity": 1,
+    "unit_price": 465.59,
+    "discount": 0,
+    "total_amount": 465.59
+  },
+  {
+    "order_id": "ORD002006",
+    "customer_id": "CUST00036",
+    "product_id": "PROD00017",
+    "order_date": "2025-12-11",
+    "quantity": 3,
+    "unit_price": 849.54,
+    "discount": 0.05,
+    "total_amount": 2421.19
+  },
+  {
+    "order_id": "ORD002007",
+    "customer_id": "CUST00077",
+    "product_id": "PROD00038",
+    "order_date": "2025-12-11",
+    "quantity": 4,
+    "unit_price": 577.12,
+    "discount": 0.05,
+    "total_amount": 2193.06
+  },
+  {
+    "order_id": "ORD002008",
+    "customer_id": "CUST00157",
+    "product_id": "PROD00019",
+    "order_date": "2025-12-11",
+    "quantity": 1,
+    "unit_price": 110.67,
+    "discount": 0,
+    "total_amount": 110.67
+  },
+  {
+    "order_id": "ORD002009",
+    "customer_id": "CUST00182",
+    "product_id": "PROD00002",
+    "order_date": "2025-12-11",
+    "quantity": 5,
+    "unit_price": 265.5,
+    "discount": 0,
+    "total_amount": 1327.5
+  },
+  {
+    "order_id": "ORD002010",
+    "customer_id": "CUST00163",
+    "product_id": "PROD00087",
+    "order_date": "2025-12-11",
+    "quantity": 4,
+    "unit_price": 1229.18,
+    "discount": 0,
+    "total_amount": 4916.72
+  },
+  {
+    "order_id": "ORD002011",
+    "customer_id": "CUST00114",
+    "product_id": "PROD00080",
+    "order_date": "2025-12-11",
+    "quantity": 3,
+    "unit_price": 497.24,
+    "discount": 0.1,
+    "total_amount": 1342.55
+  },
+  {
+    "order_id": "ORD002012",
+    "customer_id": "CUST00080",
+    "product_id": "PROD00090",
+    "order_date": "2025-12-11",
+    "quantity": 1,
+    "unit_price": 1257.23,
+    "discount": 0.05,
+    "total_amount": 1194.37
+  },
+  {
+    "order_id": "ORD002013",
+    "customer_id": "CUST00168",
+    "product_id": "PROD00067",
+    "order_date": "2025-12-11",
+    "quantity": 5,
+    "unit_price": 98.33,
+    "discount": 0.1,
+    "total_amount": 442.48
+  },
+  {
+    "order_id": "ORD002014",
+    "customer_id": "CUST00117",
+    "product_id": "PROD00053",
+    "order_date": "2025-12-11",
+    "quantity": 2,
+    "unit_price": 1852.27,
+    "discount": 0.05,
+    "total_amount": 3519.31
+  },
+  {
+    "order_id": "ORD002015",
+    "customer_id": "CUST00197",
+    "product_id": "PROD00097",
+    "order_date": "2025-12-11",
+    "quantity": 5,
+    "unit_price": 959.19,
+    "discount": 0.1,
+    "total_amount": 4316.36
+  },
+  {
+    "order_id": "ORD002016",
+    "customer_id": "CUST00090",
+    "product_id": "PROD00019",
+    "order_date": "2025-12-11",
+    "quantity": 2,
+    "unit_price": 110.67,
+    "discount": 0,
+    "total_amount": 221.34
+  },
+  {
+    "order_id": "ORD002017",
+    "customer_id": "CUST00194",
+    "product_id": "PROD00041",
+    "order_date": "2025-12-11",
+    "quantity": 1,
+    "unit_price": 1780.53,
+    "discount": 0.1,
+    "total_amount": 1602.48
+  },
+  {
+    "order_id": "ORD002018",
+    "customer_id": "CUST00196",
+    "product_id": "PROD00044",
+    "order_date": "2025-12-11",
+    "quantity": 4,
+    "unit_price": 1811.62,
+    "discount": 0.05,
+    "total_amount": 6884.16
+  },
+  {
+    "order_id": "ORD002019",
+    "customer_id": "CUST00060",
+    "product_id": "PROD00015",
+    "order_date": "2025-12-11",
+    "quantity": 5,
+    "unit_price": 130.62,
+    "discount": 0.1,
+    "total_amount": 587.79
+  },
+  {
+    "order_id": "ORD002020",
+    "customer_id": "CUST00004",
+    "product_id": "PROD00021",
+    "order_date": "2025-12-11",
+    "quantity": 5,
+    "unit_price": 976.43,
+    "discount": 0,
+    "total_amount": 4882.15
+  },
+  {
+    "order_id": "ORD002021",
+    "customer_id": "CUST00200",
+    "product_id": "PROD00006",
+    "order_date": "2025-12-11",
+    "quantity": 2,
+    "unit_price": 1800.23,
+    "discount": 0.05,
+    "total_amount": 3420.44
+  },
+  {
+    "order_id": "ORD002022",
+    "customer_id": "CUST00063",
+    "product_id": "PROD00018",
+    "order_date": "2025-12-11",
+    "quantity": 3,
+    "unit_price": 1750.23,
+    "discount": 0.05,
+    "total_amount": 4988.16
+  },
+  {
+    "order_id": "ORD002023",
+    "customer_id": "CUST00149",
+    "product_id": "PROD00028",
+    "order_date": "2025-12-11",
+    "quantity": 2,
+    "unit_price": 1921.95,
+    "discount": 0,
+    "total_amount": 3843.9
+  },
+  {
+    "order_id": "ORD002024",
+    "customer_id": "CUST00063",
+    "product_id": "PROD00057",
+    "order_date": "2025-12-11",
+    "quantity": 3,
+    "unit_price": 1745.61,
+    "discount": 0,
+    "total_amount": 5236.83
+  },
+  {
+    "order_id": "ORD002025",
+    "customer_id": "CUST00041",
+    "product_id": "PROD00095",
+    "order_date": "2025-12-11",
+    "quantity": 4,
+    "unit_price": 837.39,
+    "discount": 0.1,
+    "total_amount": 3014.6
+  },
+  {
+    "order_id": "ORD002026",
+    "customer_id": "CUST00139",
+    "product_id": "PROD00005",
+    "order_date": "2025-12-11",
+    "quantity": 1,
+    "unit_price": 803.99,
+    "discount": 0.1,
+    "total_amount": 723.59
+  },
+  {
+    "order_id": "ORD002027",
+    "customer_id": "CUST00015",
+    "product_id": "PROD00042",
+    "order_date": "2025-12-11",
+    "quantity": 4,
+    "unit_price": 570.69,
+    "discount": 0.05,
+    "total_amount": 2168.62
+  },
+  {
+    "order_id": "ORD002028",
+    "customer_id": "CUST00048",
+    "product_id": "PROD00059",
+    "order_date": "2025-12-11",
+    "quantity": 1,
+    "unit_price": 1642.87,
+    "discount": 0.05,
+    "total_amount": 1560.73
+  },
+  {
+    "order_id": "ORD002029",
+    "customer_id": "CUST00043",
+    "product_id": "PROD00010",
+    "order_date": "2025-12-11",
+    "quantity": 5,
+    "unit_price": 1033.17,
+    "discount": 0.05,
+    "total_amount": 4907.56
+  },
+  {
+    "order_id": "ORD002030",
+    "customer_id": "CUST00159",
+    "product_id": "PROD00062",
+    "order_date": "2025-12-11",
+    "quantity": 2,
+    "unit_price": 1362.24,
+    "discount": 0,
+    "total_amount": 2724.48
+  },
+  {
+    "order_id": "ORD002031",
+    "customer_id": "CUST00002",
+    "product_id": "PROD00003",
+    "order_date": "2025-12-11",
+    "quantity": 4,
+    "unit_price": 1060.07,
+    "discount": 0.1,
+    "total_amount": 3816.25
+  },
+  {
+    "order_id": "ORD002032",
+    "customer_id": "CUST00199",
+    "product_id": "PROD00014",
+    "order_date": "2025-12-11",
+    "quantity": 2,
+    "unit_price": 828.09,
+    "discount": 0.05,
+    "total_amount": 1573.37
+  },
+  {
+    "order_id": "ORD002033",
+    "customer_id": "CUST00192",
+    "product_id": "PROD00019",
+    "order_date": "2025-12-11",
+    "quantity": 4,
+    "unit_price": 110.67,
+    "discount": 0.1,
+    "total_amount": 398.41
+  },
+  {
+    "order_id": "ORD002034",
+    "customer_id": "CUST00164",
+    "product_id": "PROD00083",
+    "order_date": "2025-12-11",
+    "quantity": 5,
+    "unit_price": 1786.39,
+    "discount": 0,
+    "total_amount": 8931.95
+  },
+  {
+    "order_id": "ORD002035",
+    "customer_id": "CUST00127",
+    "product_id": "PROD00050",
+    "order_date": "2025-12-11",
+    "quantity": 5,
+    "unit_price": 263.62,
+    "discount": 0.1,
+    "total_amount": 1186.29
+  },
+  {
+    "order_id": "ORD002036",
+    "customer_id": "CUST00126",
+    "product_id": "PROD00072",
+    "order_date": "2025-12-11",
+    "quantity": 5,
+    "unit_price": 1357.86,
+    "discount": 0,
+    "total_amount": 6789.3
+  },
+  {
+    "order_id": "ORD002037",
+    "customer_id": "CUST00023",
+    "product_id": "PROD00073",
+    "order_date": "2025-12-11",
+    "quantity": 2,
+    "unit_price": 1100.4,
+    "discount": 0,
+    "total_amount": 2200.8
+  },
+  {
+    "order_id": "ORD002038",
+    "customer_id": "CUST00192",
+    "product_id": "PROD00018",
+    "order_date": "2025-12-11",
+    "quantity": 3,
+    "unit_price": 1750.23,
+    "discount": 0.05,
+    "total_amount": 4988.16
+  },
+  {
+    "order_id": "ORD002039",
+    "customer_id": "CUST00042",
+    "product_id": "PROD00051",
+    "order_date": "2025-12-11",
+    "quantity": 3,
+    "unit_price": 1798.86,
+    "discount": 0.1,
+    "total_amount": 4856.92
+  },
+  {
+    "order_id": "ORD002040",
+    "customer_id": "CUST00091",
+    "product_id": "PROD00006",
+    "order_date": "2025-12-11",
+    "quantity": 5,
+    "unit_price": 1800.23,
+    "discount": 0,
+    "total_amount": 9001.15
+  },
+  {
+    "order_id": "ORD002041",
+    "customer_id": "CUST00093",
+    "product_id": "PROD00055",
+    "order_date": "2025-12-11",
+    "quantity": 1,
+    "unit_price": 1566.95,
+    "discount": 0.1,
+    "total_amount": 1410.26
+  },
+  {
+    "order_id": "ORD002042",
+    "customer_id": "CUST00023",
+    "product_id": "PROD00069",
+    "order_date": "2025-12-11",
+    "quantity": 4,
+    "unit_price": 1330.14,
+    "discount": 0.05,
+    "total_amount": 5054.53
+  },
+  {
+    "order_id": "ORD002043",
+    "customer_id": "CUST00163",
+    "product_id": "PROD00056",
+    "order_date": "2025-12-11",
+    "quantity": 3,
+    "unit_price": 326.8,
+    "discount": 0.05,
+    "total_amount": 931.38
+  },
+  {
+    "order_id": "ORD002044",
+    "customer_id": "CUST00127",
+    "product_id": "PROD00011",
+    "order_date": "2025-12-11",
+    "quantity": 2,
+    "unit_price": 1083.08,
+    "discount": 0.05,
+    "total_amount": 2057.85
+  },
+  {
+    "order_id": "ORD002045",
+    "customer_id": "CUST00144",
+    "product_id": "PROD00094",
+    "order_date": "2025-12-11",
+    "quantity": 3,
+    "unit_price": 137.82,
+    "discount": 0.1,
+    "total_amount": 372.11
+  },
+  {
+    "order_id": "ORD002046",
+    "customer_id": "CUST00074",
+    "product_id": "PROD00059",
+    "order_date": "2025-12-11",
+    "quantity": 1,
+    "unit_price": 1642.87,
+    "discount": 0.05,
+    "total_amount": 1560.73
+  },
+  {
+    "order_id": "ORD002047",
+    "customer_id": "CUST00049",
+    "product_id": "PROD00022",
+    "order_date": "2025-12-11",
+    "quantity": 2,
+    "unit_price": 337.63,
+    "discount": 0.05,
+    "total_amount": 641.5
+  },
+  {
+    "order_id": "ORD002048",
+    "customer_id": "CUST00160",
+    "product_id": "PROD00090",
+    "order_date": "2025-12-11",
+    "quantity": 5,
+    "unit_price": 1257.23,
+    "discount": 0.05,
+    "total_amount": 5971.84
+  },
+  {
+    "order_id": "ORD002049",
+    "customer_id": "CUST00106",
+    "product_id": "PROD00094",
+    "order_date": "2025-12-11",
+    "quantity": 5,
+    "unit_price": 137.82,
+    "discount": 0,
+    "total_amount": 689.1
+  },
+  {
+    "order_id": "ORD002050",
+    "customer_id": "CUST00116",
+    "product_id": "PROD00077",
+    "order_date": "2025-12-11",
+    "quantity": 4,
+    "unit_price": 574.73,
+    "discount": 0,
+    "total_amount": 2298.92
+  }
+]
